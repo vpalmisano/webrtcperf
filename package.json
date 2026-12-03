@@ -126,7 +126,7 @@
   "optionalDependencies": {
     "chart.js": "^4.5.1",
     "chartjs-chart-error-bars": "^4.4.5",
-    "skia-canvas": "^3.0.8",
+    "skia-canvas": "^4.0.1",
     "zeromq": "^6.5.0"
   }
 }
